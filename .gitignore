@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large source dataset
+dataset/online_retail.xlsx
+
+# Generated database and Power BI export
+output/*.db
+output/PowerBI_Retail_Transactions.csv
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db

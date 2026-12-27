@@ -1,0 +1,8 @@
+TransactionType,Transaction_Count,Total_Quantity,Total_Revenue
+Product Sale,1041630,11651896,20492684.068
+Return,21911,-1055155,-1067813.76
+Postage,2122,10108,112341.0
+Manual Adjustment,1421,4607,-82796.31999999999
+Discount,177,-2872,-13484.539999999999
+Sample,104,-98,-6065.8
+Bad Debt Adjustment,6,6,-147614.08000000002

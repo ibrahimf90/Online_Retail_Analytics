@@ -1,0 +1,8 @@
+pandas
+numpy
+openpyxl
+sqlalchemy
+matplotlib
+seaborn
+jupyter
+ipykernel
